@@ -1,0 +1,19 @@
+# Credenciales y variables de entorno (NUNCA subir a GitHub)
+.env
+
+# Entornos virtuales de Python
+venv/
+.venv/
+env/
+
+# Cachés y archivos temporales
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Volúmenes locales y logs
+pgdata/
+*.log
